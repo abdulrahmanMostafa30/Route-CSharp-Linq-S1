@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Route-CSharp-Linq-S1", "Route-CSharp-Linq-S1\Route-CSharp-Linq-S1.csproj", "{0BBF453C-C660-472C-A45B-E88A62D8B57E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0BBF453C-C660-472C-A45B-E88A62D8B57E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0BBF453C-C660-472C-A45B-E88A62D8B57E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0BBF453C-C660-472C-A45B-E88A62D8B57E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0BBF453C-C660-472C-A45B-E88A62D8B57E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D6F63B2A-CC19-4928-947C-F288D84EC6E1}
+	EndGlobalSection
+EndGlobal
